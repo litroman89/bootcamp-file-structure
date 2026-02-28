@@ -1,0 +1,50 @@
+.node {
+  display: flex;
+  flex-direction: column;
+}
+
+.node-content,
+.node-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 0;
+}
+
+.arrow {
+  transition: transform 0.2s ease;
+  color: #888;
+}
+
+.arrow.open {
+  transform: rotate(90deg);
+}
+
+.icon-folder {
+  color: #f6d365;
+  fill: #f6d365;
+}
+
+.icon-file {
+  color: #999;
+}
+
+.node-link {
+  text-decoration: none;
+  color: #333;
+  cursor: pointer;
+}
+
+.node-link:hover {
+  text-decoration: underline;
+}
+
+.node-text {
+  color: #333;
+}
+
+.spacer {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+}
